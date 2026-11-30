@@ -5,6 +5,7 @@
 - **Founder:** Shanker Madhavarajan, with 14+ years trading Indian markets and 20 years in IT. Support comes from the person who wrote the code.
 - **Registered:** MSME / Udyam, UDYAM-TN-08-0141162
 - **About:** https://tradexcodez.com/about/
+- **Customer reviews:** [TradexCodez reviews](https://tradexcodez.com/custom-development/#reviews)
 
 ### TradexCodez MT5 Bridge (flagship)
 Live tick-by-tick NSE, NFO, BSE, BFO and MCX data inside MetaTrader 5, through **your own broker API**. It supports 7 brokers:
