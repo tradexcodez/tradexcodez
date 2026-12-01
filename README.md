@@ -18,6 +18,7 @@ MT5 Bridge by broker: [Zerodha Kite Connect](https://tradexcodez.com/tradexcodez
 ### One-click execution and options tools
 - **OneClick Lite** and **AIO OCT**: one-click orders with stop loss, target, trailing stop and OCO. https://tradexcodez.com/tradexcodez-aio-oct/
 - **Options Trader**: MT5 option chain panel with 8 ready strategies. https://tradexcodez.com/tradexcodez-options-trader/
+- **Options Scanner (EOD F&O)**: paid end-of-day scanner for NSE stock options, with a chart link on every result. Works with all 7 supported brokers. https://tradexcodez.com/eod-scanner/
 - **Auto SL & TP Manager**, scanners and Python automation.
 
 ### Plans (per month)
